@@ -5,6 +5,8 @@ https://github.com/barionleg/crux/releases/tag/5.0
 https://barionleg.github.io/crux/
 
 <img width="778" height="540" alt="image" src="https://github.com/user-attachments/assets/30aa6b9d-686c-4480-ae25-756d482d5d5e" />
+<img width="731" height="439" alt="image" src="https://github.com/user-attachments/assets/2afdf309-3d5d-466e-96ae-9b3f9b3ac8df" />
+
 
 https://thermo.flexnetoperations.com/control/thmo/download?element=3693808
 
