@@ -8,6 +8,7 @@ https://barionleg.github.io/crux/
 
 https://thermo.flexnetoperations.com/control/thmo/download?element=3693808
 
+<img width="804" height="251" alt="image" src="https://github.com/user-attachments/assets/5997441a-b164-4359-af15-17cc605327a2" />
 
 
 https://thermo.flexnetoperations.com/control/thmo/index
@@ -16,4 +17,4 @@ https://thermo.flexnetoperations.com/control/thmo/index
 
 https://corporate.thermofisher.com/us/en/index.html
 
-<img width="412" height="45" alt="image" src="https://github.com/user-attachments/assets/339a8a6d-e8e3-4ab7-9454-8a5da11de3b5" />
+<img width="412" height="145" alt="image" src="https://github.com/user-attachments/assets/339a8a6d-e8e3-4ab7-9454-8a5da11de3b5" />
