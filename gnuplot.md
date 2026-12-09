@@ -1,3 +1,5 @@
+[gnuplot](https://github.com/barionleg/crux/wiki/gnuplot/)
+
 http://www.gnuplot.info/
 
 ![image](https://github.com/barionleg/runasdate/assets/102619282/db3523f0-4d55-4255-a46c-992fca012338)
